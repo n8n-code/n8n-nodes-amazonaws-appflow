@@ -53,9 +53,34 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post create connector profile, Post create flow, Post delete connector profile, Post delete flow, Post describe connector, Post describe connector entity, Post describe connector profiles, Post describe connectors, Post describe flow, Post describe flow execution records, Post list connector entities, Post list connectors, Post list flows, Get list tags for resource, Post tag resource, Post register connector, Post start flow, Post stop flow, Post unregister connector, Delete untag resource, Post update connector profile, Post update connector registration, Post update flow |
+<details>
+<summary><b>Default</b> (23 operations)</summary>
+
+- Post Create Connector Profile
+- Post Create Flow
+- Post Delete Connector Profile
+- Post Delete Flow
+- Post Describe Connector
+- Post Describe Connector Entity
+- Post Describe Connector Profiles
+- Post Describe Connectors
+- Post Describe Flow
+- Post Describe Flow Execution Records
+- Post List Connector Entities
+- Post List Connectors
+- Post List Flows
+- Get List Tags For Resource
+- Post Tag Resource
+- Post Register Connector
+- Post Start Flow
+- Post Stop Flow
+- Post Unregister Connector
+- Delete Untag Resource
+- Post Update Connector Profile
+- Post Update Connector Registration
+- Post Update Flow
+
+</details>
 
 ---
 

@@ -1500,7 +1500,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Version",
+			"displayName": "API Version",
 			"name": "apiVersion",
 			"type": "string",
 			"default": "",
@@ -2468,7 +2468,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Version",
+			"displayName": "API Version",
 			"name": "apiVersion",
 			"type": "string",
 			"default": "",

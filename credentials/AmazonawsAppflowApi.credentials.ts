@@ -8,7 +8,7 @@ import type {
 export class AmazonawsAppflowApi implements ICredentialType {
 	name = 'N8nDevAmazonawsAppflowApi';
 
-	displayName = 'amazonaws-appflow API';
+	displayName = 'Amazonaws Appflow API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsAppflow/amazonaws-appflow.png', dark: 'file:../nodes/AmazonawsAppflow/amazonaws-appflow.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsAppflowApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://appflow.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-appflow API server',
+			description: 'The base URL of your Amazonaws Appflow API server',
 		},
 		{
 			displayName: 'API Key',
